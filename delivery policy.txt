@@ -1,2 +1,4 @@
+Document title: Northstar Office — Delivery Support Policy
+Source reference: D1
 
-test
+If an order’s expected delivery date has passed and its status is not “Delivered”, advise the customer to contact the support team and provide their order ID. The support team can investigate the delay. An expected delivery date is an estimate, not a guarantee. The shipping carrier is doing everything possible to deliver the package on time. Do not promise a revised delivery date, refund, or compensation. If an order cannot be found, ask the customer to check their order ID.
